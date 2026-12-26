@@ -1,4 +1,4 @@
-:root{--bg:#05050a;--ink:#e9ecf5;--mut:#8a90a6;--cy:#3fd0ff;--pk:#ff2e88;--vi:#a77bff;--glass:rgba(16,18,30,.55);--line:rgba(255,255,255,.09);--r:20px;--sec-gap:clamp(48px,4.6vw,72px);--font:"Inter","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
+:root{--bg:#05050a;--ink:#e9ecf5;--mut:#8a90a6;--cy:#3fd0ff;--pk:#ff2e88;--vi:#a77bff;--glass:rgba(16,18,30,.55);--line:rgba(255,255,255,.09);--r:20px;--sec-gap:clamp(42px,4vw,62px);--font:"Inter","Segoe UI",system-ui,-apple-system,Roboto,sans-serif;--mono:"JetBrains Mono",ui-monospace,Consolas,monospace}
 *{box-sizing:border-box;margin:0;padding:0}
 html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--bg);color:var(--ink);font-family:var(--font);line-height:1.55;overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -207,7 +207,7 @@ img{max-width:100%;display:block}
 .foot-block{padding:24px;border-radius:20px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(255,255,255,.035),rgba(255,255,255,.01))}
 .foot-block .foot-title{margin-bottom:16px}
 .foot-block .socials{display:grid;grid-template-columns:1fr;justify-content:stretch}
-.foot-block:nth-child(2) .socials{grid-template-columns:1fr 1fr}
+.foot-block:nth-child(2) .socials{grid-template-columns:repeat(3,minmax(0,1fr))}
 .socials a{height:100%;box-sizing:border-box}
 .socials span b{font-weight:600}
 .socials small b{font-weight:400}
@@ -221,7 +221,7 @@ img{max-width:100%;display:block}
 .ico.img img{width:28px;height:28px;border-radius:6px}
 .c-logo{overflow:hidden;padding:0}
 .c-logo img{width:100%;height:100%;object-fit:cover}
-@media (max-width:820px){.foot-cols{grid-template-columns:1fr}.foot-block:nth-child(2) .socials{grid-template-columns:1fr}.lang{margin-left:auto;margin-right:8px}}
+@media (max-width:980px){.foot-cols{grid-template-columns:1fr}.foot-block:nth-child(2) .socials{grid-template-columns:1fr}.lang{margin-left:auto;margin-right:8px}}
 .foot-block .socials li.wide{grid-column:1/-1}
 .secret .card-in>p.tag:first-of-type{margin-top:22px}
 .card-in:has(>.status){padding-top:44px}.featured .card-in:has(>.status){padding-top:46px}

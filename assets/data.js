@@ -7,22 +7,18 @@
 window.NOMBER_DATA = {
   projects: [
     {
-      id: "downgrab",
-      title: "DownGrab",
-      tagline: { ru: "Ведущий проект · Telegram-бот", en: "Flagship project · Telegram bot" },
+      id: "obsidian",
+      title: "Obsidian Plugins",
+      tagline: { ru: "Каталог плагинов для Obsidian", en: "Catalog of Obsidian plugins" },
       description: {
-        ru: "Telegram-бот для скачивания видео с YouTube, Twitter/X и других платформ. Кинул ссылку — забрал видео. Флагман экосистемы DownGrab.",
-        en: "A Telegram bot that downloads videos from YouTube, Twitter/X and other platforms. Drop a link — grab the video. The flagship of the DownGrab ecosystem."
+        ru: "Сайт-каталог со всеми моими плагинами для Obsidian: описания, установка, обновления — в одном месте. Сайт уже работает.",
+        en: "A catalog site with all my Obsidian plugins: descriptions, installation and updates in one place. The site is live."
       },
       status: { ru: "Работает", en: "Live" },
-      image: "assets/downgrab-256.jpg",
-      url: "https://downgrab.github.io/",
-      accent: "#ff8a2a",
-      links: [
-        { label: { ru: "Бот", en: "Bot" }, url: "https://t.me/DownGrabBot", icon: "bot" },
-        { label: { ru: "Канал", en: "Channel" }, url: "https://t.me/DownGrab", icon: "tg" },
-        { label: { ru: "Сайт", en: "Website" }, url: "https://downgrab.github.io/", icon: "web" }
-      ]
+      image: "assets/obsidian.svg",
+      url: "https://nomberobsidian.github.io/",
+      accent: "#a77bff",
+      links: [ { label: { ru: "Сайт", en: "Website" }, url: "https://nomberobsidian.github.io/", icon: "web" }, { label: { ru: "Канал", en: "Channel" }, url: "https://t.me/NomberObsidian", icon: "tg" }, { label: "GitHub", url: "https://github.com/NOMBER", icon: "gh" } ]
     },
     {
       id: "nombersoftware",
@@ -42,18 +38,22 @@ window.NOMBER_DATA = {
       ]
     },
     {
-      id: "obsidian",
-      title: "Obsidian Plugins",
-      tagline: { ru: "Каталог плагинов для Obsidian", en: "Catalog of Obsidian plugins" },
+      id: "downgrab",
+      title: "DownGrab",
+      tagline: { ru: "Ведущий проект · Telegram-бот", en: "Flagship project · Telegram bot" },
       description: {
-        ru: "Сайт-каталог со всеми моими плагинами для Obsidian: описания, установка, обновления — в одном месте. Сайт уже работает.",
-        en: "A catalog site with all my Obsidian plugins: descriptions, installation and updates in one place. The site is live."
+        ru: "Telegram-бот для скачивания видео с YouTube, Twitter/X и других платформ. Кинул ссылку — забрал видео. Флагман экосистемы DownGrab.",
+        en: "A Telegram bot that downloads videos from YouTube, Twitter/X and other platforms. Drop a link — grab the video. The flagship of the DownGrab ecosystem."
       },
       status: { ru: "Работает", en: "Live" },
-      image: "assets/obsidian.svg",
-      url: "https://nomberobsidian.github.io/",
-      accent: "#a77bff",
-      links: [ { label: { ru: "Сайт", en: "Website" }, url: "https://nomberobsidian.github.io/", icon: "web" }, { label: { ru: "Канал", en: "Channel" }, url: "https://t.me/NomberObsidian", icon: "tg" }, { label: "GitHub", url: "https://github.com/NOMBER", icon: "gh" } ]
+      image: "assets/downgrab-256.jpg",
+      url: "https://downgrab.github.io/",
+      accent: "#ff8a2a",
+      links: [
+        { label: { ru: "Бот", en: "Bot" }, url: "https://t.me/DownGrabBot", icon: "bot" },
+        { label: { ru: "Канал", en: "Channel" }, url: "https://t.me/DownGrab", icon: "tg" },
+        { label: { ru: "Сайт", en: "Website" }, url: "https://downgrab.github.io/", icon: "web" }
+      ]
     },
     {
       id: "injplayground",
@@ -105,6 +105,10 @@ window.NOMBER_DATA = {
     {
       id: "surrealizmy",
       title: "Surrealizmy",
+      description: {
+        ru: "Моя сюрреалистическая вселенная, которую я создаю с 2020 года.",
+        en: "My surreal universe, which I've been building since 2020."
+      },
       status: { ru: "Скоро", en: "Coming Soon" },
       release: {
         iso: "2026-12-26T20:26:00+03:00",
@@ -119,7 +123,7 @@ window.NOMBER_DATA = {
   archive: [
     {
       id: "teamjudy",
-      title: "TEAM JUDY / Клуб Джуди | Cyberpunk 2077",
+      title: { ru: "Клуб Джуди | Cyberpunk 2077", en: "TEAM JUDY | Cyberpunk 2077" },
       tagline: { ru: "Digital Heritage Project", en: "Digital Heritage Project" },
       status: { ru: "Засекречено", en: "Classified" },
       accent: "#d9b36c"
