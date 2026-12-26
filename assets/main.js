@@ -37,17 +37,28 @@
       </div></article>`;
   };
 
+  const desktopLayout = matchMedia("(min-width:1101px)");
   const equalizeHeroCards = () => {
     const groups = [
       [$("#col-left .card"), $("#col-right .card")].filter(Boolean),
       [...document.querySelectorAll("#col-bottom .card")]
     ];
+    if (!desktopLayout.matches) {
+      groups.flat().forEach(el => { el.style.minHeight = ""; });
+      return;
+    }
     groups.forEach(group => {
       if (!group.length) return;
       group.forEach(el => { el.style.minHeight = ""; });
       const max = Math.max(...group.map(el => el.getBoundingClientRect().height));
       if (max > 0) group.forEach(el => { el.style.minHeight = `${Math.ceil(max)}px`; });
     });
+    const top = groups[0];
+    if (top.length) {
+      const topH = Math.max(...top.map(el => el.getBoundingClientRect().height));
+      const hero = $(".hero");
+      if (hero) hero.style.setProperty("--top-card-h", `${Math.ceil(topH)}px`);
+    }
   };
 
   const render = () => {
