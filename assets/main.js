@@ -38,27 +38,45 @@
   };
 
   const desktopLayout = matchMedia("(min-width:1101px)");
-  const equalizeHeroCards = () => {
-    const groups = [
-      [$("#col-left .card"), $("#col-right .card")].filter(Boolean),
-      [...document.querySelectorAll("#col-bottom .card")]
-    ];
+  const layoutHero = () => {
+    const hero = $(".hero");
+    if (!hero) return;
+    const tops = [$("#col-left .card"), $("#col-right .card")].filter(Boolean);
+    const bottoms = [...document.querySelectorAll("#col-bottom .card")];
+    const all = [...tops, ...bottoms];
     if (!desktopLayout.matches) {
-      groups.flat().forEach(el => { el.style.minHeight = ""; });
+      all.forEach(el => { el.style.minHeight = ""; });
+      ["--mascot-w", "--mascot-h", "--top-card-w", "--top-card-h", "--top-card-offset", "--bottom-gap"].forEach(p => hero.style.removeProperty(p));
       return;
     }
-    groups.forEach(group => {
-      if (!group.length) return;
-      group.forEach(el => { el.style.minHeight = ""; });
-      const max = Math.max(...group.map(el => el.getBoundingClientRect().height));
-      if (max > 0) group.forEach(el => { el.style.minHeight = `${Math.ceil(max)}px`; });
-    });
-    const top = groups[0];
-    if (top.length) {
-      const topH = Math.max(...top.map(el => el.getBoundingClientRect().height));
-      const hero = $(".hero");
-      if (hero) hero.style.setProperty("--top-card-h", `${Math.ceil(topH)}px`);
-    }
+    const vw = document.documentElement.clientWidth;
+    const vh = window.innerHeight;
+    const topCardW = Math.min(320, Math.max(300, vw * 0.22));
+    hero.style.setProperty("--top-card-w", `${topCardW}px`);
+    all.forEach(el => { el.style.minHeight = ""; });
+    const topH = Math.max(...tops.map(el => el.getBoundingClientRect().height));
+    const bottomH = Math.max(...bottoms.map(el => el.getBoundingClientRect().height));
+    tops.forEach(el => { el.style.minHeight = `${Math.ceil(topH)}px`; });
+    bottoms.forEach(el => { el.style.minHeight = `${Math.ceil(bottomH)}px`; });
+    const heroCS = getComputedStyle(hero);
+    const stageMT = parseFloat(getComputedStyle($(".stage")).marginTop);
+    const headH = $(".hero-head").getBoundingClientRect().height;
+    const heroInner = hero.clientWidth - parseFloat(heroCS.paddingLeft) - parseFloat(heroCS.paddingRight);
+    const S = parseFloat(heroCS.paddingTop) + headH + stageMT;
+    const gap = Math.min(14, Math.max(10, vh * 0.012));
+    const marginBottom = 8;
+    const raise = 0.58;
+    const availW = Math.max(320, heroInner - topCardW * 2);
+    const HbyW = availW * 0.557142857;
+    const HmaxByH = (vh - marginBottom - S - ((1 - raise) * topH + gap + bottomH)) / 0.705;
+    const H = Math.max(260, Math.min(1050 * 0.557142857, HbyW, HmaxByH));
+    const W = H / 0.557142857;
+    const offset = 0.705 * H - raise * topH;
+    hero.style.setProperty("--mascot-w", `${W.toFixed(2)}px`);
+    hero.style.setProperty("--mascot-h", `${H.toFixed(2)}px`);
+    hero.style.setProperty("--top-card-h", `${topH.toFixed(2)}px`);
+    hero.style.setProperty("--top-card-offset", `${offset.toFixed(2)}px`);
+    hero.style.setProperty("--bottom-gap", `${gap.toFixed(2)}px`);
   };
 
   const render = () => {
@@ -101,13 +119,13 @@
       `<div class="vault reveal"><div class="vault-icon" aria-hidden="true">🗄️</div><h3>${esc(T("vault.t"))}</h3><p>${esc(T("vault.p"))}</p></div>`;
 
     window.applyI18n && window.applyI18n(lang);
-    equalizeHeroCards();
+    layoutHero();
     document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
   };
   render();
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalizeHeroCards);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(layoutHero);
   let eqRaf = 0;
-  addEventListener("resize", () => { cancelAnimationFrame(eqRaf); eqRaf = requestAnimationFrame(equalizeHeroCards); });
+  addEventListener("resize", () => { cancelAnimationFrame(eqRaf); eqRaf = requestAnimationFrame(layoutHero); });
   document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
     lang = b.dataset.lang; try { localStorage.setItem("lang", lang); } catch (e) {}
     render(); bindTilt();
