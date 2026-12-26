@@ -34,6 +34,19 @@
       </div></article>`;
   };
 
+  const equalizeHeroCards = () => {
+    const groups = [
+      [$("#col-left .card"), $("#col-right .card")].filter(Boolean),
+      [...document.querySelectorAll("#col-bottom .card")]
+    ];
+    groups.forEach(group => {
+      if (!group.length) return;
+      group.forEach(el => { el.style.minHeight = ""; });
+      const max = Math.max(...group.map(el => el.getBoundingClientRect().height));
+      if (max > 0) group.forEach(el => { el.style.minHeight = `${Math.ceil(max)}px`; });
+    });
+  };
+
   const render = () => {
     const P = D.projects || [];
     $("#col-left").innerHTML = P[0] ? card(P[0], "featured") : "";
@@ -63,7 +76,7 @@
       return `<article class="card community reveal" style="--acc:#66c0f4">
         <div class="card-in"><div class="c-logo">${cLogo}</div><div>
           ${c.status ? `<span class="status">${esc(tr(c.status))}</span>` : ""}
-          <h3 style="font-size:26px">${esc(cTitle)}</h3>${cTagline ? `<p class="tag">${esc(cTagline)}</p>` : ""}
+          <h3>${esc(cTitle)}</h3>${cTagline ? `<p class="tag">${esc(cTagline)}</p>` : ""}
           ${badges}${cRelease}
           ${cDesc ? `<div class="more"><div><p>${esc(cDesc)}</p></div></div>` : ""}
           ${(c.links && c.links.length) ? `<div class="links">${links(c.links)}</div>` : ""}</div></div></article>`;
@@ -74,9 +87,13 @@
       `<div class="vault reveal"><div class="vault-icon" aria-hidden="true">🗄️</div><h3>${esc(T("vault.t"))}</h3><p>${esc(T("vault.p"))}</p></div>`;
 
     window.applyI18n && window.applyI18n(lang);
+    equalizeHeroCards();
     document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
   };
   render();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(equalizeHeroCards);
+  let eqRaf = 0;
+  addEventListener("resize", () => { cancelAnimationFrame(eqRaf); eqRaf = requestAnimationFrame(equalizeHeroCards); });
   document.querySelectorAll(".lang button").forEach(b => b.addEventListener("click", () => {
     lang = b.dataset.lang; try { localStorage.setItem("lang", lang); } catch (e) {}
     render(); bindTilt();
