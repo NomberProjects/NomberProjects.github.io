@@ -46,7 +46,7 @@
     const all = [...tops, ...bottoms];
     if (!desktopLayout.matches) {
       all.forEach(el => { el.style.minHeight = ""; });
-      ["--mascot-w", "--mascot-h", "--top-card-w", "--top-card-h", "--top-card-offset", "--bottom-gap"].forEach(p => hero.style.removeProperty(p));
+      ["--mascot-w", "--mascot-h", "--top-card-w", "--top-card-h"].forEach(p => hero.style.removeProperty(p));
       return;
     }
     const vw = document.documentElement.clientWidth;
@@ -63,20 +63,15 @@
     const headH = $(".hero-head").getBoundingClientRect().height;
     const heroInner = hero.clientWidth - parseFloat(heroCS.paddingLeft) - parseFloat(heroCS.paddingRight);
     const S = parseFloat(heroCS.paddingTop) + headH + stageMT;
-    const gap = Math.min(14, Math.max(10, vh * 0.012));
-    const marginBottom = 8;
-    const raise = 0.58;
-    const availW = Math.max(320, heroInner - topCardW * 2);
-    const HbyW = availW * 0.557142857;
-    const HmaxByH = (vh - marginBottom - S - ((1 - raise) * topH + gap + bottomH)) / 0.705;
+    const marginBottom = 10;
+    const WmaxByWidth = Math.max(320, (heroInner - topCardW) / 0.8167);
+    const HbyW = WmaxByWidth * 0.557142857;
+    const HmaxByH = (vh - marginBottom - S - bottomH) / 0.80;
     const H = Math.max(260, Math.min(1050 * 0.557142857, HbyW, HmaxByH));
     const W = H / 0.557142857;
-    const offset = 0.705 * H - raise * topH;
     hero.style.setProperty("--mascot-w", `${W.toFixed(2)}px`);
     hero.style.setProperty("--mascot-h", `${H.toFixed(2)}px`);
     hero.style.setProperty("--top-card-h", `${topH.toFixed(2)}px`);
-    hero.style.setProperty("--top-card-offset", `${offset.toFixed(2)}px`);
-    hero.style.setProperty("--bottom-gap", `${gap.toFixed(2)}px`);
   };
 
   const render = () => {

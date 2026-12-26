@@ -25,8 +25,8 @@ window.NOMBER_DATA = {
       title: "NomberSoftware",
       tagline: { ru: "Каталог программ и инструментов", en: "Software and tools catalog" },
       description: {
-        ru: "Программы и инструменты NOMBER в одном месте. Уже внутри — KotoClicker, автокликер с котиком для Windows.",
-        en: "NOMBER's software and tools in one place. Featuring KotoClicker, an autoclicker with a cat for Windows."
+        ru: "Пополняющаяся коллекция настольных приложений, браузерных расширений и инструментов для продуктивности, разработанных NOMBER.",
+        en: "A growing collection of desktop applications, browser extensions, and productivity tools developed by NOMBER."
       },
       status: { ru: "Работает", en: "Live" },
       image: "assets/software.svg",
