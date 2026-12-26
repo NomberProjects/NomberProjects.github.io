@@ -19,7 +19,10 @@
   let lang = window.detectLang ? window.detectLang() : "ru";
   const tr = v => (v && typeof v === "object") ? (v[lang] ?? v.ru ?? v.en ?? "") : (v ?? "");
   const T = k => (window.I18N?.[lang] || {})[k] ?? k;
-  const links = arr => (arr || []).map(l => `<a class="btn" href="${esc(l.url)}"${ext(l.url)}>${icon(l.icon)}${esc(tr(l.label))}</a>`).join("");
+  const links = arr => (arr || []).map(l => {
+    const label = tr(l.label);
+    return `<a class="btn" href="${esc(l.url)}"${ext(l.url)} aria-label="${esc(label)}" title="${esc(label)}">${icon(l.icon)}<span class="btn-label">${esc(label)}</span></a>`;
+  }).join("");
 
   const card = (p, cls = "") => {
     const title = tr(p.title);
@@ -29,7 +32,7 @@
     return `<article class="card reveal ${cls}" style="--acc:${esc(p.accent || "#3fd0ff")}" tabindex="-1">
       <div class="card-in">${p.status ? `<span class="status">${esc(tr(p.status))}</span>` : ""}
         <div class="card-top">${img}<div><h3>${esc(title)}</h3>${tagline ? `<p class="tag">${esc(tagline)}</p>` : ""}</div></div>
-        ${description ? `<div class="more"><div><p>${esc(description)}</p></div></div>` : ""}
+        ${description ? `<div class="more"><div><p>${esc(description)}</p></div></div><button class="more-toggle" type="button" aria-expanded="false"><span>${esc(T("card.more"))}</span></button>` : ""}
         ${(p.links && p.links.length) ? `<div class="links">${links(p.links)}</div>` : ""}
       </div></article>`;
   };
@@ -78,7 +81,7 @@
           ${c.status ? `<span class="status">${esc(tr(c.status))}</span>` : ""}
           <h3>${esc(cTitle)}</h3>${cTagline ? `<p class="tag">${esc(cTagline)}</p>` : ""}
           ${badges}${cRelease}
-          ${cDesc ? `<div class="more"><div><p>${esc(cDesc)}</p></div></div>` : ""}
+          ${cDesc ? `<div class="more"><div><p>${esc(cDesc)}</p></div></div><button class="more-toggle" type="button" aria-expanded="false"><span>${esc(T("card.more"))}</span></button>` : ""}
           ${(c.links && c.links.length) ? `<div class="links">${links(c.links)}</div>` : ""}</div></div></article>`;
     }).join("");
 
@@ -116,8 +119,21 @@
   };
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
-  // tap to open on touch
-  document.addEventListener("click", e => { const c = e.target.closest(".card"); if (c && !e.target.closest("a")) c.classList.toggle("open"); });
+  // tap / toggle description
+  const setCardOpen = (c, open) => {
+    c.classList.toggle("open", open);
+    c.querySelectorAll(".more-toggle").forEach(btn => {
+      btn.setAttribute("aria-expanded", String(open));
+      const label = btn.querySelector("span");
+      if (label) label.textContent = T(open ? "card.less" : "card.more");
+    });
+  };
+  document.addEventListener("click", e => {
+    const btn = e.target.closest(".more-toggle");
+    if (btn) { const c = btn.closest(".card"); if (c) { e.preventDefault(); setCardOpen(c, !c.classList.contains("open")); } return; }
+    const c = e.target.closest(".card");
+    if (c && !e.target.closest("a") && !e.target.closest("button")) setCardOpen(c, !c.classList.contains("open"));
+  });
 
   if (reduce) return;
 
