@@ -4,7 +4,7 @@
 window.I18N = {
   ru: {
     "meta.title": "NOMBER — NomberProjects · Автор, разработчик, создатель экосистем",
-    "meta.desc": "NomberProjects — хаб всех проектов NOMBER: DownGrab, NomberSoftware, плагины для Obsidian, сообщество Критики Steam и проекты в разработке.",
+    "meta.desc": "NomberProjects — хаб всех проектов NOMBER: DownGrab, INJ Playground, NomberSoftware, плагины для Obsidian, сообщества и проекты в разработке.",
     "og.desc": "Автор · Разработчик · Создатель экосистем. Хаб всех проектов NOMBER.",
     "skip": "Перейти к проектам", "a.top": "NomberProjects — наверх", "a.sections": "Разделы", "a.lang": "Язык сайта",
     "nav.projects": "Проекты", "nav.wip": "В разработке", "nav.com": "Сообщества", "nav.arc": "Архив", "nav.contact": "Связь", "nav.blog": "Dev-блог", "nav.home": "Главная",
@@ -22,7 +22,7 @@ window.I18N = {
     "aside": "Также:", "aside.link": "амбассадорское портфолио",
     "hub": "Хаб всех проектов —",
     "card.site": "сайт проекта", "secret.aria": "Засекреченный проект", "secret.grif": "Гриф: СС", "secret.stamp": "СЕКРЕТНО", "secret.denied": "ДОСТУП ЗАПРЕЩЁН", "secret.obj": "Объект №",
-    "com.tgbadge": "Telegram-канал",
+    "com.tgbadge": "Telegram-канал", "com.release": "Релиз",
     "vault.t": "Хранилище запечатано", "vault.p": "Скоро здесь появятся архивные проекты — для памяти.",
     "404.p": "Детектив обыскал весь город — такой страницы нет.", "404.a": "На главную",
     "blog.meta.title": "Dev-блог — NOMBER Devlog · NomberProjects",
@@ -46,7 +46,7 @@ window.I18N = {
   },
   en: {
     "meta.title": "NOMBER — NomberProjects · Author, developer, ecosystem builder",
-    "meta.desc": "NomberProjects — the hub of all NOMBER projects: DownGrab, NomberSoftware, Obsidian plugins, the Critics Steam community and projects in development.",
+    "meta.desc": "NomberProjects — the hub of all NOMBER projects: DownGrab, INJ Playground, NomberSoftware, Obsidian plugins, communities and projects in development.",
     "og.desc": "Author · Developer · Ecosystem builder. The hub of all NOMBER projects.",
     "skip": "Skip to projects", "a.top": "NomberProjects — back to top", "a.sections": "Sections", "a.lang": "Site language",
     "nav.projects": "Projects", "nav.wip": "In development", "nav.com": "Communities", "nav.arc": "Archive", "nav.contact": "Contact", "nav.blog": "Dev blog", "nav.home": "Home",
@@ -64,7 +64,7 @@ window.I18N = {
     "aside": "Also:", "aside.link": "ambassador portfolio",
     "hub": "Hub of all projects —",
     "card.site": "project website", "secret.aria": "Classified project", "secret.grif": "Top secret", "secret.stamp": "CLASSIFIED", "secret.denied": "ACCESS DENIED", "secret.obj": "Object #",
-    "com.tgbadge": "Telegram channel",
+    "com.tgbadge": "Telegram channel", "com.release": "Release",
     "vault.t": "The vault is sealed", "vault.p": "Archived projects will appear here soon — for the memories.",
     "404.p": "The detective searched the whole city — this page doesn't exist.", "404.a": "Back home",
     "blog.meta.title": "Dev blog — NOMBER Devlog · NomberProjects",

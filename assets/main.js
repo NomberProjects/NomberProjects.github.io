@@ -10,7 +10,8 @@
     bot: '<path d="M12 2a1.5 1.5 0 0 1 1 2.6V6h4a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3h4V4.6A1.5 1.5 0 0 1 12 2zM9 11a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zm6 0a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3zM1 11h2v5H1zm20 0h2v5h-2z"/>',
     web: '<path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15 15 0 0 0-1.3-3.9A8 8 0 0 1 18.9 8zM12 4c.8 1.2 1.5 2.5 1.9 4h-3.8c.4-1.5 1.1-2.8 1.9-4zM4.3 14a8 8 0 0 1 0-4h3.4a16 16 0 0 0 0 4zm.8 2h3a15 15 0 0 0 1.3 3.9A8 8 0 0 1 5.1 16zm3-8h-3a8 8 0 0 1 4.3-3.9A15 15 0 0 0 8.1 8zM12 20c-.8-1.2-1.5-2.5-1.9-4h3.8c-.4 1.5-1.1 2.8-1.9 4zm2.3-6H9.7a14 14 0 0 1 0-4h4.6a14 14 0 0 1 0 4zm.3 5.9c.6-1.2 1-2.5 1.3-3.9h3a8 8 0 0 1-4.3 3.9zm1.7-5.9a16 16 0 0 0 0-4h3.4a8 8 0 0 1 0 4z"/>',
     gh: '<path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/>',
-    mail: '<path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/>'
+    mail: '<path d="M2 5h20v14H2zm2 2v.5l8 5 8-5V7l-8 5z"/>',
+    x: '<path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>'
   };
   const icon = k => `<svg viewBox="0 0 24 24" aria-hidden="true">${ICONS[k] || ICONS.web}</svg>`;
   const ext = u => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : "";
@@ -22,12 +23,14 @@
 
   const card = (p, cls = "") => {
     const title = tr(p.title);
+    const tagline = tr(p.tagline);
+    const description = tr(p.description);
     const img = p.image ? `<a class="logo" href="${esc(p.url || p.links?.[0]?.url || "#")}"${ext(p.url || "")} aria-label="${esc(title)} — ${esc(T("card.site"))}"><img src="${esc(p.image)}" alt="" loading="lazy" width="64" height="64"></a>` : "";
     return `<article class="card reveal ${cls}" style="--acc:${esc(p.accent || "#3fd0ff")}" tabindex="-1">
       <div class="card-in">${p.status ? `<span class="status">${esc(tr(p.status))}</span>` : ""}
-        <div class="card-top">${img}<div><h3>${esc(title)}</h3><p class="tag">${esc(tr(p.tagline))}</p></div></div>
-        <div class="more"><div><p>${esc(tr(p.description))}</p></div></div>
-        <div class="links">${links(p.links)}</div>
+        <div class="card-top">${img}<div><h3>${esc(title)}</h3>${tagline ? `<p class="tag">${esc(tagline)}</p>` : ""}</div></div>
+        ${description ? `<div class="more"><div><p>${esc(description)}</p></div></div>` : ""}
+        ${(p.links && p.links.length) ? `<div class="links">${links(p.links)}</div>` : ""}
       </div></article>`;
   };
 
@@ -44,17 +47,27 @@
           <span class="stamp">${esc(T("secret.stamp"))}</span><div class="denied">${esc(T("secret.denied"))}</div></div></article>`
       : `<article class="card secret reveal" tabindex="0">
           <div class="card-in"><span class="status">${esc(tr(w.status))}</span><p class="tag">${esc(T("secret.obj"))}${String(i + 1).padStart(3, "0")}</p><h3>${esc(tr(w.title))}</h3>
-          <p class="tag" style="margin-top:6px;color:#c4c9da">${esc(tr(w.tagline))}</p>
+          ${tr(w.tagline) ? `<p class="tag" style="margin-top:6px;color:#c4c9da">${esc(tr(w.tagline))}</p>` : ""}
           <span class="redact" style="width:80%"></span><span class="redact" style="width:55%"></span>
           <span class="stamp">${esc(T("secret.stamp"))}</span></div></article>`).join("");
 
-    $("#com-grid").innerHTML = (D.communities || []).map(c => `<article class="card community reveal" style="--acc:#66c0f4">
-        <div class="card-in"><div class="c-logo">${c.image ? (c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="${esc(c.image)}" alt="${esc(tr(c.title))}" loading="lazy" width="88" height="88"></a>` : `<img src="${esc(c.image)}" alt="${esc(tr(c.title))}" loading="lazy" width="88" height="88">`) : "🎮"}</div><div>
-          <span class="status">${esc(tr(c.status))}</span>
-          <h3 style="font-size:26px">${esc(tr(c.title))}</h3><p class="tag">${esc(tr(c.tagline))}</p>
-          <span class="badge">${esc(tr(c.badge))}</span><span class="badge">${esc(T("com.tgbadge"))}</span>
-          <div class="more"><div><p>${esc(tr(c.description))}</p></div></div>
-          <div class="links">${links(c.links)}</div></div></div></article>`).join("");
+    $("#com-grid").innerHTML = (D.communities || []).map(c => {
+      const cTitle = tr(c.title);
+      const cLogo = c.image
+        ? (c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="${esc(c.image)}" alt="${esc(cTitle)}" loading="lazy" width="88" height="88"></a>` : `<img src="${esc(c.image)}" alt="${esc(cTitle)}" loading="lazy" width="88" height="88">`)
+        : esc(c.logo || "🎮");
+      const hasTg = (c.links || []).some(l => l.icon === "tg");
+      const badges = `${c.badge ? `<span class="badge">${esc(tr(c.badge))}</span>` : ""}${hasTg ? `<span class="badge">${esc(T("com.tgbadge"))}</span>` : ""}`;
+      const cTagline = tr(c.tagline), cDesc = tr(c.description);
+      const cRelease = c.release ? `<p class="release"><span>${esc(T("com.release"))}</span> <time datetime="${esc(c.release.iso)}">${esc(tr(c.release.text))}</time></p>` : "";
+      return `<article class="card community reveal" style="--acc:#66c0f4">
+        <div class="card-in"><div class="c-logo">${cLogo}</div><div>
+          ${c.status ? `<span class="status">${esc(tr(c.status))}</span>` : ""}
+          <h3 style="font-size:26px">${esc(cTitle)}</h3>${cTagline ? `<p class="tag">${esc(cTagline)}</p>` : ""}
+          ${badges}${cRelease}
+          ${cDesc ? `<div class="more"><div><p>${esc(cDesc)}</p></div></div>` : ""}
+          ${(c.links && c.links.length) ? `<div class="links">${links(c.links)}</div>` : ""}</div></div></article>`;
+    }).join("");
 
     const A = D.archive || [];
     $("#arc-grid").innerHTML = A.length ? A.map(p => card(p)).join("") :
