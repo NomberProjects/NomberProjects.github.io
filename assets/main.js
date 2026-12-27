@@ -97,8 +97,7 @@
       const cLogo = c.image
         ? (c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener"><img src="${esc(c.image)}" alt="${esc(cTitle)}" loading="lazy" width="88" height="88"></a>` : `<img src="${esc(c.image)}" alt="${esc(cTitle)}" loading="lazy" width="88" height="88">`)
         : esc(c.logo || "🎮");
-      const hasTg = (c.links || []).some(l => l.icon === "tg");
-      const badges = `${c.badge ? `<span class="badge">${esc(tr(c.badge))}</span>` : ""}${hasTg ? `<span class="badge">${esc(T("com.tgbadge"))}</span>` : ""}`;
+      const badges = c.badge ? `<span class="badge">${esc(tr(c.badge))}</span>` : "";
       const cTagline = tr(c.tagline), cDesc = tr(c.description);
       const cRelease = c.release ? `<p class="release"><span>${esc(T("com.release"))}</span> <time datetime="${esc(c.release.iso)}">${esc(tr(c.release.text))}</time></p>` : "";
       return `<article class="card community reveal" style="--acc:${esc(c.accent || "#66c0f4")}">
