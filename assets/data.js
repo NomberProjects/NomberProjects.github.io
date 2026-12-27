@@ -104,18 +104,21 @@ window.NOMBER_DATA = {
     },
     {
       id: "surrealizmy",
-      title: "Surrealizmy",
+      title: { ru: "Сюрреализмы", en: "Surrealizmy" },
       description: {
-        ru: "Моя сюрреалистическая вселенная, которую я создаю с 2020 года.",
-        en: "My surreal universe, which I've been building since 2020."
+        ru: "Авторская сюрреалистическая вселенная, которую я создаю с 2020 года. Мир необычных явлений, загадочных локаций, вымышленных архивов и историй, стирающих границы между реальностью и воображением.",
+        en: "An original surreal universe I've been building since 2020. A world of strange phenomena, mysterious locations, fictional archives, and stories that blur the boundaries between reality and imagination."
       },
-      status: { ru: "Скоро", en: "Coming Soon" },
-      release: {
-        iso: "2026-12-26T20:26:00+03:00",
-        text: { ru: "26 декабря 2026 · 20:26 MSK (UTC+3)", en: "December 26, 2026 · 20:26 MSK (UTC+3)" }
-      },
-      logo: "S",
-      links: [ { label: "Telegram", url: "https://t.me/Surrealizmy", icon: "tg" } ]
+      badge: { ru: "Авторская вселенная · Творческий проект", en: "Fictional universe · Creative project" },
+      status: { ru: "Работает", en: "Live" },
+      image: "assets/surrealizmy.svg",
+      url: "https://surrealizmy.github.io/",
+      accent: "#cf8b5d",
+      links: [
+        { label: { ru: "Сайт", en: "Website" }, url: "https://surrealizmy.github.io/", icon: "web" },
+        { label: "Telegram", url: "https://t.me/Surrealizmy", icon: "tg" },
+        { label: "YouTube", url: "https://youtube.com/@Surrealizmy", icon: "yt" }
+      ]
     }
   ],
 

@@ -127,8 +127,8 @@ img{max-width:100%;display:block}
 .community .card-in{display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center;padding:14px 20px}
 .community .card-in:has(>.status){padding-top:14px}
 .community h3{font-size:22px}
-.community .c-logo{width:64px;height:64px;border-radius:17px;font-size:30px}
-.community .badge{margin-top:4px}
+.community .c-logo{width:64px;height:64px;border-radius:17px;font-size:30px;box-shadow:0 0 30px -6px var(--acc)}
+.community .badge{margin-top:4px;background:color-mix(in srgb,var(--acc) 12%,transparent);color:color-mix(in srgb,var(--acc) 55%,#fff);border-color:color-mix(in srgb,var(--acc) 35%,transparent)}
 .community .release{margin-top:6px}
 .community .more p{padding-top:6px}
 .community .links{margin-top:8px}
@@ -388,11 +388,12 @@ img{max-width:100%;display:block}
   .community h3{font-size:18px;line-height:1.2}
   .community .tag{font-size:12px;line-height:1.35}
   .community .status{top:10px;right:10px;font-size:9.5px;padding:2px 6px}
-  .community .badge{font-size:10px;padding:2px 7px;margin:4px 6px 0 0}
+  .community .badge{font-size:9.5px;letter-spacing:.06em;padding:2px 6px;margin:4px 5px 0 0}
   .community .release{font-size:11px;margin-top:5px;line-height:1.4}
   .community .more p{font-size:12px;line-height:1.45;padding-top:5px}
-  .community .links{margin-top:8px;gap:6px}
-  .community .btn{padding:7px 10px;font-size:12.5px}
+  .community .links{margin-top:8px;gap:4px}
+  .community .btn{padding:6px 6px;font-size:12px;gap:5px}
+  .community .btn svg{width:14px;height:14px}
 
   /* Archive — compact rows */
   .archive-grid{grid-template-columns:1fr;gap:8px}
