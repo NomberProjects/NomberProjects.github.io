@@ -105,6 +105,7 @@ window.NOMBER_DATA = {
     {
       id: "surrealizmy",
       title: { ru: "Сюрреализмы", en: "Surrealizmy" },
+      tagline: { ru: "Авторская сюрреалистическая вселенная", en: "An original surreal universe" },
       description: {
         ru: "Авторская сюрреалистическая вселенная, которую я создаю с 2020 года. Мир необычных явлений, загадочных локаций, вымышленных архивов и историй, стирающих границы между реальностью и воображением.",
         en: "An original surreal universe I've been building since 2020. A world of strange phenomena, mysterious locations, fictional archives, and stories that blur the boundaries between reality and imagination."
