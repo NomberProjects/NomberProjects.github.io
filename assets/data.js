@@ -91,26 +91,29 @@ window.NOMBER_DATA = {
     {
       id: "criticssteam",
       title: { ru: "Критики Steam", en: "Critics Steam" },
-      tagline: { ru: "Пост-ироничное сообщество", en: "Post-ironic community" },
+      tagline: { ru: "Постироничное игровое сообщество", en: "Post-ironic gaming community" },
       description: {
-        ru: "Передовое по контенту пост-ироничное сообщество с мемами и всем про экосистему Steam. Есть канал в Telegram и свой сайт.",
-        en: "A content-first post-ironic community with memes and everything about the Steam ecosystem. Has a Telegram channel and its own website."
+        ru: "Независимое сообщество о культуре Steam, мемах, сатире, игровых новостях и нестандартном взгляде на игровую индустрию.",
+        en: "An independent community exploring Steam culture through memes, satire, gaming news, and unconventional perspectives."
       },
-      badge: { ru: "CIS · на русском языке", en: "CIS · Russian-language" },
+      badge: { ru: "Steam · Игровая культура · Русскоязычное · С 2020 года", en: "Steam · Gaming culture · Russian-speaking · Since 2020" },
       status: { ru: "Работает", en: "Live" },
       image: "assets/criticssteam.webp",
       url: "https://criticssteam.github.io/",
-      links: [ { label: { ru: "Сайт", en: "Website" }, url: "https://criticssteam.github.io/", icon: "web" }, { label: { ru: "Канал", en: "Channel" }, url: "https://t.me/criticssteam", icon: "tg" } ]
+      links: [
+        { label: { ru: "Сайт", en: "Website" }, url: "https://criticssteam.github.io/", icon: "web" },
+        { label: "Telegram", url: "https://t.me/criticssteam", icon: "tg" }
+      ]
     },
     {
       id: "surrealizmy",
       title: { ru: "Сюрреализмы", en: "Surrealizmy" },
-      tagline: { ru: "Авторская сюрреалистическая вселенная", en: "An original surreal universe" },
+      tagline: { ru: "Авторская сюрреалистическая вселенная", en: "Original surreal universe" },
       description: {
-        ru: "Авторская сюрреалистическая вселенная, которую я создаю с 2020 года. Мир необычных явлений, загадочных локаций, вымышленных архивов и историй, стирающих границы между реальностью и воображением.",
-        en: "An original surreal universe I've been building since 2020. A world of strange phenomena, mysterious locations, fictional archives, and stories that blur the boundaries between reality and imagination."
+        ru: "Мир, наполненный необъяснимыми явлениями, загадочными локациями, вымышленными архивами и взаимосвязанными историями.",
+        en: "A world filled with unexplained phenomena, mysterious locations, fictional archives, and interconnected stories."
       },
-      badge: { ru: "Авторская вселенная · Творческий проект", en: "Fictional universe · Creative project" },
+      badge: { ru: "Сюрреализм · Миростроение · С 2020 года", en: "Surrealism · Worldbuilding · Since 2020" },
       status: { ru: "Работает", en: "Live" },
       image: "assets/surrealizmy.svg",
       url: "https://surrealizmy.github.io/",
