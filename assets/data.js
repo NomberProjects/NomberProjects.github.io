@@ -96,7 +96,7 @@ window.NOMBER_DATA = {
         ru: "Независимое сообщество о культуре Steam, мемах, сатире, игровых новостях и нестандартном взгляде на игровую индустрию.",
         en: "An independent community exploring Steam culture through memes, satire, gaming news, and unconventional perspectives."
       },
-      badge: { ru: "Steam · Игровая культура · Русскоязычное", en: "Steam · Gaming culture · Russian-speaking" },
+      badge: { ru: "Steam · Игровая культура · Русскоязычное · С 2020 года", en: "Steam · Gaming culture · Russian-speaking · Since 2020" },
       status: { ru: "Работает", en: "Live" },
       image: "assets/criticssteam.webp",
       url: "https://criticssteam.github.io/",
