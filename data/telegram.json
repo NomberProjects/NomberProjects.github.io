@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:56:55Z",
+  "updated": "2026-12-28T07:57:29Z",
   "channel": {
     "name": "NOMBER Devlog",
     "username": "NomberDev",
@@ -13,7 +13,7 @@
       "id": 8,
       "url": "https://t.me/NomberDev/8",
       "date": "2026-12-27T17:26:02+00:00",
-      "views": "3",
+      "views": "4",
       "text_html": "<b>💼</b><b> My new project: Surrealizmy</b><br><br>Since 2020, I've been developing my own surreal universe through short stories, visual interpretations and mysterious fragments of an interconnected reality.<br><br>Originally a series of publications within my <a href=\"https://criticssteam.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Critics</a> Steam project, Surrealizmy is now becoming an independent creative universe with its own dedicated platform.<br><b><br></b><b>🌐</b><b> The website brings together:</b><br><br>• 132 original publications from the historical archive.<br>• An encyclopedia of characters, phenomena, artifacts and locations.<br>• An interactive atlas and relationship graph.<br>• Timelines, hypotheses and unexplored mysteries.<br>• A 3D environment that visitors can freely explore directly in their browser.<br><br>At the heart of this universe lies a mysterious phenomenon known as ZF, the true nature of which remains largely unexplored.<br><br>I'll continue expanding both the universe itself and the technical possibilities of its platform, gradually introducing new stories, animated interpretations and explorable environments.<br><br>🌍<b> Website:</b> <a href=\"http://surrealizmy.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">surrealizmy.github.io</a><br>📢 <b>Telegram: </b><a href=\"https://t.me/Surrealizmy\" target=\"_blank\" rel=\"noopener noreferrer\">@Surrealizmy</a><br><br>Five years of creative work, now with a world of its own. <b>🍄</b>",
       "photos": [
         "data/media/8-p0.jpg"
@@ -26,7 +26,7 @@
       "id": 7,
       "url": "https://t.me/NomberDev/7",
       "date": "2026-12-27T11:25:21+00:00",
-      "views": "3",
+      "views": "4",
       "text_html": "🤝<b> My new project: INJ Playground</b><br><br>I've developed and launched a dedicated platform for projects built by the <a href=\"https://x.com/injective\" target=\"_blank\" rel=\"noopener noreferrer\">Injective</a> community.<br><br>The idea is to preserve community creations, help developers gain visibility and make their projects easier to discover.<br><br>The platform currently features 19 projects from 15 creators, with individual project pages, creator profiles, screenshot galleries, thematic collections, an interactive ecosystem map and a release timeline.<br><br>I'll continue maintaining and expanding the platform as new community projects emerge.<br><br>📌 Website: <a href=\"http://inj-playground.vercel.app/\" target=\"_blank\" rel=\"noopener noreferrer\">inj-playground.vercel.app</a><br>💻 X: <a href=\"http://x.com/INJPlayground\" target=\"_blank\" rel=\"noopener noreferrer\">x.com/INJPlayground</a><br>📢 Telegram: <a href=\"https://t.me/INJPlayground\" target=\"_blank\" rel=\"noopener noreferrer\">@INJPlayground</a><br><br>Another project added to my development <a href=\"https://nomberprojects.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">portfolio</a>! 🎮",
       "photos": [
         "data/media/7-p0.jpg"
@@ -39,7 +39,7 @@
       "id": 6,
       "url": "https://t.me/NomberDev/6",
       "date": "2026-11-19T19:28:01+00:00",
-      "views": "12",
+      "views": "13",
       "text_html": "🎬 <b>Another little milestone for my personal projects!</b><br><br>I've launched a dedicated <a href=\"https://nombersoftware.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">website</a> for <b>NomberSoftware</b>, where I'll be bringing together all my software projects.<br><br>And the second project is already in development: <b>NF-Tune</b>, an open-source Windows utility designed to make system cleanup and optimization as simple, efficient, and effective as possible.<br><br>The goal is simple: less bloat, better performance, and full control over your PC.<br><br>More updates coming soon!<br><br>▸ <a href=\"https://t.me/NomberSoftware\" target=\"_blank\" rel=\"noopener noreferrer\">@NomberSoftware</a> | <a href=\"https://nomberprojects.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Nomber Projects</a> | <a href=\"https://donatre.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Support</a>",
       "photos": [
         "data/media/6-p0.jpg"
@@ -52,7 +52,7 @@
       "id": 5,
       "url": "https://t.me/NomberDev/5",
       "date": "2026-11-11T22:07:01+00:00",
-      "views": "16",
+      "views": "17",
       "text_html": "<b>Another project I want to introduce is </b><a href=\"https://kotoclick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\"><b>KotoClicker</b></a><b>, an open-source autoclicker for Windows. </b><b>🐱</b><br><br>The idea was simple: create a convenient tool for automating repetitive mouse and keyboards actions, without unnecessary complexity.<br><br>But I also wanted to give it some personality. That's how a lazy ginger cat and its little mouse sidekick became the face of KotoClicker.<br><br>Underneath the cute appearance is a capable automation tool with automatic clicking, scrolling, drag &amp; drop, macro recording and playback, customizable hotkeys and more.<br><br>The project is fully offline and open-source under the GNU GPL v3 license. No telemetry, no unnecessary background processes, and your macros stay on your computer.<br><br>A small utility that grew into a project of its own.<br><br> 📱  <a href=\"https://github.com/NOMBER/KotoClicker\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a> | <a href=\"https://kotoclick.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Website</a><br><br>More updates and experiments to come!<br><br><a href=\"https://nomberprojects.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Nomber Projects</a> | <a href=\"https://donatre.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Support</a> 😼🐭",
       "photos": [
         "data/media/5-p0.jpg"
