@@ -1,19 +1,32 @@
 {
-  "updated": "2026-12-28T07:57:29Z",
+  "updated": "2026-12-31T21:49:30Z",
   "channel": {
     "name": "NOMBER Devlog",
     "username": "NomberDev",
     "url": "https://t.me/NomberDev",
     "description_html": "An independent developer's journal featuring updates on my projects, open-source tools, new releases, experiments, and everything happening behind the scenes.<br><br><a href=\"https://t.me/NomberObsidian\" target=\"_blank\" rel=\"noopener noreferrer\">@NomberObsidian</a> / <a href=\"https://t.me/NomberSoftware\" target=\"_blank\" rel=\"noopener noreferrer\">@NomberSoftware</a><br><br>Built with curiosity, creativity, and a little help from AI.",
     "avatar": "data/media/avatar.jpg",
-    "subscribers": "9"
+    "subscribers": "10"
   },
   "posts": [
+    {
+      "id": 10,
+      "url": "https://t.me/NomberDev/10",
+      "date": "2026-12-31T17:39:46+00:00",
+      "views": "4",
+      "text_html": "<b>One more personal project goes live before the end of 2026! </b><b>🎉</b><br><br>Introducing NF-Staking-Monitor, an independent Web3 analytics terminal.<br><br>• Explore and compare staking yields across 46 assets and protocols.<br>• Research 669 validators and 99 liquidity pools.<br>• Analyze historical yields, fees, TVL and risk metrics.<br>• Calculate potential staking returns.<br>• Follow ecosystem news and technical updates.<br>• Customize your personal analytics workspace.<br><br>Data is automatically refreshed every Monday, Wednesday and Friday at 06:00 UTC, with a continuously growing historical archive.<br><br>Available in English and Russian.<br><br>💻 &gt; <a href=\"http://nf-staking-monitor.vercel.app/\" target=\"_blank\" rel=\"noopener noreferrer\">nf-staking-monitor.vercel.app</a><br><br>Excited to see how much valuable data this project will accumulate throughout 2027! 📊",
+      "photos": [
+        "data/media/10-p0.jpg"
+      ],
+      "videos": [],
+      "document": "",
+      "type": "photo"
+    },
     {
       "id": 8,
       "url": "https://t.me/NomberDev/8",
       "date": "2026-12-27T17:26:02+00:00",
-      "views": "4",
+      "views": "8",
       "text_html": "<b>💼</b><b> My new project: Surrealizmy</b><br><br>Since 2020, I've been developing my own surreal universe through short stories, visual interpretations and mysterious fragments of an interconnected reality.<br><br>Originally a series of publications within my <a href=\"https://criticssteam.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Critics</a> Steam project, Surrealizmy is now becoming an independent creative universe with its own dedicated platform.<br><b><br></b><b>🌐</b><b> The website brings together:</b><br><br>• 132 original publications from the historical archive.<br>• An encyclopedia of characters, phenomena, artifacts and locations.<br>• An interactive atlas and relationship graph.<br>• Timelines, hypotheses and unexplored mysteries.<br>• A 3D environment that visitors can freely explore directly in their browser.<br><br>At the heart of this universe lies a mysterious phenomenon known as ZF, the true nature of which remains largely unexplored.<br><br>I'll continue expanding both the universe itself and the technical possibilities of its platform, gradually introducing new stories, animated interpretations and explorable environments.<br><br>🌍<b> Website:</b> <a href=\"http://surrealizmy.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">surrealizmy.github.io</a><br>📢 <b>Telegram: </b><a href=\"https://t.me/Surrealizmy\" target=\"_blank\" rel=\"noopener noreferrer\">@Surrealizmy</a><br><br>Five years of creative work, now with a world of its own. <b>🍄</b>",
       "photos": [
         "data/media/8-p0.jpg"
@@ -26,7 +39,7 @@
       "id": 7,
       "url": "https://t.me/NomberDev/7",
       "date": "2026-12-27T11:25:21+00:00",
-      "views": "4",
+      "views": "8",
       "text_html": "🤝<b> My new project: INJ Playground</b><br><br>I've developed and launched a dedicated platform for projects built by the <a href=\"https://x.com/injective\" target=\"_blank\" rel=\"noopener noreferrer\">Injective</a> community.<br><br>The idea is to preserve community creations, help developers gain visibility and make their projects easier to discover.<br><br>The platform currently features 19 projects from 15 creators, with individual project pages, creator profiles, screenshot galleries, thematic collections, an interactive ecosystem map and a release timeline.<br><br>I'll continue maintaining and expanding the platform as new community projects emerge.<br><br>📌 Website: <a href=\"http://inj-playground.vercel.app/\" target=\"_blank\" rel=\"noopener noreferrer\">inj-playground.vercel.app</a><br>💻 X: <a href=\"http://x.com/INJPlayground\" target=\"_blank\" rel=\"noopener noreferrer\">x.com/INJPlayground</a><br>📢 Telegram: <a href=\"https://t.me/INJPlayground\" target=\"_blank\" rel=\"noopener noreferrer\">@INJPlayground</a><br><br>Another project added to my development <a href=\"https://nomberprojects.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">portfolio</a>! 🎮",
       "photos": [
         "data/media/7-p0.jpg"
