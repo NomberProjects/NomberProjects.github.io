@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:49:30Z",
+  "updated": "2027-01-01T02:38:17Z",
   "channel": {
     "name": "NOMBER Devlog",
     "username": "NomberDev",
@@ -13,7 +13,7 @@
       "id": 10,
       "url": "https://t.me/NomberDev/10",
       "date": "2026-12-31T17:39:46+00:00",
-      "views": "4",
+      "views": "5",
       "text_html": "<b>One more personal project goes live before the end of 2026! </b><b>🎉</b><br><br>Introducing NF-Staking-Monitor, an independent Web3 analytics terminal.<br><br>• Explore and compare staking yields across 46 assets and protocols.<br>• Research 669 validators and 99 liquidity pools.<br>• Analyze historical yields, fees, TVL and risk metrics.<br>• Calculate potential staking returns.<br>• Follow ecosystem news and technical updates.<br>• Customize your personal analytics workspace.<br><br>Data is automatically refreshed every Monday, Wednesday and Friday at 06:00 UTC, with a continuously growing historical archive.<br><br>Available in English and Russian.<br><br>💻 &gt; <a href=\"http://nf-staking-monitor.vercel.app/\" target=\"_blank\" rel=\"noopener noreferrer\">nf-staking-monitor.vercel.app</a><br><br>Excited to see how much valuable data this project will accumulate throughout 2027! 📊",
       "photos": [
         "data/media/10-p0.jpg"
@@ -26,7 +26,7 @@
       "id": 8,
       "url": "https://t.me/NomberDev/8",
       "date": "2026-12-27T17:26:02+00:00",
-      "views": "8",
+      "views": "9",
       "text_html": "<b>💼</b><b> My new project: Surrealizmy</b><br><br>Since 2020, I've been developing my own surreal universe through short stories, visual interpretations and mysterious fragments of an interconnected reality.<br><br>Originally a series of publications within my <a href=\"https://criticssteam.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">Critics</a> Steam project, Surrealizmy is now becoming an independent creative universe with its own dedicated platform.<br><b><br></b><b>🌐</b><b> The website brings together:</b><br><br>• 132 original publications from the historical archive.<br>• An encyclopedia of characters, phenomena, artifacts and locations.<br>• An interactive atlas and relationship graph.<br>• Timelines, hypotheses and unexplored mysteries.<br>• A 3D environment that visitors can freely explore directly in their browser.<br><br>At the heart of this universe lies a mysterious phenomenon known as ZF, the true nature of which remains largely unexplored.<br><br>I'll continue expanding both the universe itself and the technical possibilities of its platform, gradually introducing new stories, animated interpretations and explorable environments.<br><br>🌍<b> Website:</b> <a href=\"http://surrealizmy.github.io/\" target=\"_blank\" rel=\"noopener noreferrer\">surrealizmy.github.io</a><br>📢 <b>Telegram: </b><a href=\"https://t.me/Surrealizmy\" target=\"_blank\" rel=\"noopener noreferrer\">@Surrealizmy</a><br><br>Five years of creative work, now with a world of its own. <b>🍄</b>",
       "photos": [
         "data/media/8-p0.jpg"
